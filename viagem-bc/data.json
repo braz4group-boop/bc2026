@@ -1,0 +1,623 @@
+{
+  "_leia_me": "Arquivo único com todos os dados do app. Edite à vontade: preços (preco = valor para 2 sem Prime; economiaPrime = quanto o Prime desconta), horários, dias, restaurantes e o roteiro do Beto Carrero. Dias da semana em 'dias': 0=Dom, 1=Seg, 2=Ter, 3=Qua, 4=Qui, 5=Sex, 6=Sáb. Depois de editar, publique de novo; o app busca a versão nova quando houver internet.",
+  "meta": {
+    "titulo": "BC 2026/27",
+    "inicio": "2026-12-29",
+    "fim": "2027-01-10",
+    "pessoas": 2,
+    "carro": { "modelo": "VW Polo", "kmPorLitro": 13, "precoGasolina": 6.35 },
+    "listaGoogle": "Viagem 2026🌊✨",
+    "centroMapa": [-27.0, -48.63],
+    "hospedagemPadrao": { "nome": "Hospedagem", "endereco": "", "lat": null, "lng": null }
+  },
+
+  "prime": {
+    "nome": "Prime Gourmet – BC & Região",
+    "assinatura": 249,
+    "parcelas": 12,
+    "valorParcela": 20.75,
+    "regras": [
+      "Assinatura BC & Região: R$ 249/ano, ou 12x de R$ 20,75 sem juros (mesmo valor, então compensa parcelar). Nenhum cupom visível.",
+      "Só existe 1 voucher por estabelecimento no ano, e cada voucher vale para 2 pessoas. O mesmo restaurante pode aparecer como reserva em mais de um dia, mas só pode ser usado uma vez.",
+      "O desconto é sempre no item de menor valor. Bebidas, sobremesas, entradas e taxa de serviço não entram.",
+      "Na maioria dos restaurantes basta informar na hora de pagar. Ingressos de atração são comprados na bilheteria.",
+      "Cobre parceiros em BC, Itajaí, Itapema, Porto Belo, Tijucas e Pomerode.",
+      "NÃO cobre Florianópolis nem Blumenau (são outras regiões)."
+    ],
+    "cidadesCobertas": ["Balneário Camboriú", "Itajaí", "Itapema", "Porto Belo", "Tijucas", "Pomerode"]
+  },
+
+  "cenarios": {
+    "dia06": { "titulo": "Quarta 06/01", "opcoes": { "outlets": "Outlets", "florianopolis": "Florianópolis" }, "padrao": "outlets" },
+    "pomerode": { "titulo": "Quinta 07/01 – Pomerode", "opcoes": { "carro": "Carro próprio", "carona": "Carona" }, "padrao": "carro" },
+    "prime": { "titulo": "Prime Gourmet", "opcoes": { "com": "Com Prime", "sem": "Sem Prime" }, "padrao": "com" }
+  },
+
+  "lugares": [
+    { "id": "bestburguer", "nome": "Bestburguer", "tipo": "restaurante", "cozinha": "Hambúrguer", "bairro": "Barra Sul", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJJ-jvMjfL2JQRNqUfzHIdn7A", "lat": -27.0074026, "lng": -48.6100535, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.6, "avaliacoes": 1509, "horario": "Ter a Dom 18h30–23h · fecha segunda",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 2, 3, 4, 5, 6], "horario": "Ter a Dom 18h30–23h", "feriado": "nao" },
+      "preco": 150, "economiaPrime": 50, "obs": "Fecha às segundas." },
+
+    { "id": "duladu", "nome": "Duladu Balneário Shopping", "tipo": "restaurante", "cozinha": "Italiano", "bairro": "Estados (Balneário Shopping)", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJWydUI6S12JQRGWCj3O1xIco", "lat": -26.9924016, "lng": -48.6467201, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 447, "horario": "Todos os dias 11h–23h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 11h–23h", "feriado": "nao" },
+      "preco": 230, "economiaPrime": 90, "obs": "" },
+
+    { "id": "sabor-na-brasa", "nome": "Sabor na Brasa", "tipo": "restaurante", "cozinha": "Carnes", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJ0QoyWaK32JQRunsrclpGcvc", "lat": -26.9934899, "lng": -48.6291673, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 278, "horario": "Conferir no Google",
+      "prime": { "tem": true, "regra": "2x1 no prato individual ou 50% no prato para 2", "dias": [0, 1, 3, 4, 5, 6], "horario": "Prime não vale às terças", "feriado": "nao_informado" },
+      "preco": 220, "economiaPrime": 90, "obs": "Pedir o prato para 2 com 50%. Prime fecha às terças." },
+
+    { "id": "guacamole", "nome": "Guacamole", "tipo": "restaurante", "cozinha": "Mexicano", "bairro": "Barra Sul", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJzTGGM1e22JQRDmXR6d4V6mI", "lat": -27.0074092, "lng": -48.6098671, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 7974, "horario": "Todos os dias 19h–0h",
+      "prime": { "tem": true, "regra": "2x1 (não vale no rodízio)", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 19h–0h", "feriado": "sim" },
+      "preco": 200, "economiaPrime": 70, "reservar": true, "obs": "Reservar com antecedência. Não vale no rodízio." },
+
+    { "id": "didge", "nome": "Didge BravaMall", "tipo": "restaurante", "cozinha": "Hambúrguer", "bairro": "Praia Brava", "cidade": "Itajaí",
+      "place_id": "ChIJt4ZtUsrJ2JQRRFeN_v48xkE", "lat": -26.9444621, "lng": -48.6311154, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 885, "horario": "Todos os dias, almoço e jantar",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias, almoço e jantar", "feriado": "sim" },
+      "preco": 180, "economiaPrime": 65, "obs": "Steakburger." },
+
+    { "id": "cantina-crush", "nome": "Cantina Crush", "tipo": "restaurante", "cozinha": "Massas e risotos", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJ41O3RWS32JQR_sqMDqaHkxk", "lat": -27.0003769, "lng": -48.6326973, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 169, "horario": "Ter a Dom 19h–23h30",
+      "prime": { "tem": true, "regra": "2x1, só à la carte", "dias": [0, 2, 3, 4, 5, 6], "horario": "Ter a Dom 19h–23h30", "feriado": "nao" },
+      "preco": 200, "economiaPrime": 75, "reservar": true, "obs": "Reservar com antecedência." },
+
+    { "id": "nuur", "nome": "Nuur Lebanese Bakery", "tipo": "restaurante", "cozinha": "Libanês", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJ8yOmb9S32JQR387jfZrySNY", "lat": -26.9953562, "lng": -48.6289025, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 467, "horario": "Ter a Dom 18h–23h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 2, 3, 4, 5, 6], "horario": "Ter a Dom 18h–23h", "feriado": "nao_informado" },
+      "preco": 170, "economiaPrime": 60, "obs": "" },
+
+    { "id": "o-terrier", "nome": "O Terrier", "tipo": "restaurante", "cozinha": "Hot dog e burger", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJYTAz2wG22JQRUGFPY4CX6_Q", "lat": -26.9838137, "lng": -48.6355422, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 2296, "horario": "Todos os dias 11h30–0h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 11h30–0h", "feriado": "sim" },
+      "preco": 100, "economiaPrime": 35, "obs": "Aberto até 0h: bom para a volta do Beto Carrero." },
+
+    { "id": "yor-burger", "nome": "Yor Burger", "tipo": "restaurante", "cozinha": "Hambúrguer", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJc6eGIS212JQRN_MA4Ed_ywM", "lat": -26.9893102, "lng": -48.6333159, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 2384, "horario": "Todos os dias 18h–0h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 18h–0h", "feriado": "sim" },
+      "preco": 150, "economiaPrime": 50, "obs": "Reserva coringa de vários dias, mas o voucher só pode ser usado 1 vez." },
+
+    { "id": "vino", "nome": "Vino!", "tipo": "restaurante", "cozinha": "Bistrô", "bairro": "Beira Rio", "cidade": "Itajaí",
+      "place_id": "ChIJZ_5LwgrL2JQRVo_0usHXg2I", "lat": -26.9143791, "lng": -48.6536339, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 229, "horario": "Seg a Sáb 17h30–23h30",
+      "prime": { "tem": true, "regra": "2x1", "dias": [1, 2, 3, 4, 5, 6], "horario": "Seg a Sáb 17h30–23h30", "feriado": "nao_informado" },
+      "preco": 250, "economiaPrime": 90, "obs": "" },
+
+    { "id": "hanks", "nome": "Hank's Original Burger", "tipo": "restaurante", "cozinha": "Hambúrguer", "bairro": "Centro", "cidade": "Itajaí",
+      "place_id": "ChIJ5eG89yHN2JQRZ6JnAjEyenc", "lat": -26.909177, "lng": -48.6548057, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 1498, "horario": "Ter a Dom 18h–23h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [0, 2, 3, 4, 5, 6], "horario": "Ter a Dom 18h–23h", "feriado": "nao" },
+      "preco": 150, "economiaPrime": 50, "obs": "" },
+
+    { "id": "sophis", "nome": "Sophis Café", "tipo": "cafe", "cozinha": "Café", "bairro": "Anexo à Havan", "cidade": "Itapema",
+      "place_id": "ChIJ79zOGgmx2JQRyMbvkfRbDug", "lat": -27.1188863, "lng": -48.6101529, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 823, "horario": "Todos os dias 9h–21h",
+      "prime": { "tem": true, "regra": "2x1 no combo doce + salgado + bebida", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 9h–21h", "feriado": "nao" },
+      "preco": 90, "economiaPrime": 45, "obs": "" },
+
+    { "id": "lugano", "nome": "Lugano", "tipo": "cafe", "cozinha": "Café e chocolates", "bairro": "Dentro do Porto Belo Outlet Premium", "cidade": "Porto Belo",
+      "place_id": "ChIJQZ6ihGiv2JQR6FU1hdUq35o", "lat": -27.2027505, "lng": -48.6124159, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.3, "avaliacoes": 205, "horario": "Todos os dias 10h–22h",
+      "prime": { "tem": true, "regra": "2x1 no combo salgado + doce + bebida", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 10h–22h", "feriado": "nao_informado" },
+      "preco": 90, "economiaPrime": 45, "obs": "Lanche de almoço." },
+
+    { "id": "maestro", "nome": "Maestro Gelato e Café", "tipo": "cafe", "cozinha": "Gelato", "bairro": "Dentro do Porto Belo Outlet Premium", "cidade": "Porto Belo",
+      "place_id": "ChIJcTCXJnKv2JQRiJDEFMSk0fQ", "lat": -27.2014065, "lng": -48.6138398, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 523, "horario": "Todos os dias 10h–22h",
+      "prime": { "tem": true, "regra": "2x1 no gelato", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 10h–22h", "feriado": "nao_informado" },
+      "preco": 50, "economiaPrime": 25, "obs": "" },
+
+    { "id": "truck-da-nona", "nome": "Truck da Nona", "tipo": "cafe", "cozinha": "Crepes", "bairro": "Píer Oporto", "cidade": "Itapema",
+      "place_id": "ChIJyStYOQCv2JQR5JPShfxlhCY", "lat": -27.1429211, "lng": -48.5841816, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 5.0, "avaliacoes": 326, "horario": "Todos os dias 10h–22h30",
+      "prime": { "tem": true, "regra": "2x1 no crepe", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Todos os dias 10h–22h30", "feriado": "nao_informado" },
+      "preco": 90, "economiaPrime": 35, "obs": "Reserva para almoço salgado no dia dos outlets (fora da soma)." },
+
+    { "id": "albertos", "nome": "Alberto's", "tipo": "restaurante", "cozinha": "Pizza (rodízio)", "bairro": "Meia Praia", "cidade": "Itapema",
+      "place_id": "ChIJHcg125Gv2JQRYa3gTKT15Rc", "lat": -27.1298857, "lng": -48.6015054, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.5, "avaliacoes": 2455, "horario": "Ter a Dom 18h30–22h30",
+      "prime": { "tem": true, "regra": "2x1 no rodízio", "dias": [0, 2, 3, 4, 5, 6], "horario": "Ter a Dom 18h30–22h30", "feriado": "nao" },
+      "preco": 170, "economiaPrime": 70, "obs": "No rodízio, pedir os sabores sem frutos do mar." },
+
+    { "id": "cottura", "nome": "Cottura Pasta Fresca", "tipo": "restaurante", "cozinha": "Massas", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJzZjz9zm32JQR0G7z55f6ntA", "lat": -26.9960722, "lng": -48.6286631, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 5.0, "avaliacoes": 186, "horario": "Qua a Sex almoço; Qui e Sex jantar 19h30–23h; Sáb 11h–17h",
+      "prime": { "tem": true, "regra": "2x1", "dias": [3, 4, 5, 6], "horario": "Qua a Sex almoço; Qui e Sex jantar 19h30–23h; Sáb 11h–17h", "feriado": "nao_informado" },
+      "preco": 180, "economiaPrime": 70, "obs": "Massa fresca." },
+
+    { "id": "pastaio", "nome": "Pastaio", "tipo": "restaurante", "cozinha": "Contemporâneo (carnes e massas)", "bairro": "Pioneiros", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJKQxsLuTJ2JQRTB6524IB-t4", "lat": -26.9701723, "lng": -48.6338315, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.7, "avaliacoes": 130, "horario": "Qui a Sáb jantar 19h–23h",
+      "prime": { "tem": true, "regra": "2x1 (não vale no menu executivo)", "dias": [4, 5, 6], "horario": "Qui a Sáb jantar 19h–23h", "feriado": "nao_informado" },
+      "preco": 260, "economiaPrime": 90, "reservar": true, "obs": "Reservar com antecedência." },
+
+    { "id": "drummond", "nome": "Restaurante Drummond", "tipo": "restaurante", "cozinha": "Contemporâneo (tem carnes)", "bairro": "Praia Brava", "cidade": "Itajaí",
+      "place_id": "ChIJe6gVbI7J2JQRl_fMN-X6twU", "lat": -26.956291, "lng": -48.630272, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.9, "avaliacoes": 4989, "horario": "Ter a Sáb jantar 19h–23h",
+      "prime": { "tem": true, "regra": "2x1 no prato individual (não vale em entradas)", "dias": [2, 3, 4, 5, 6], "horario": "Ter a Sáb jantar 19h–23h", "feriado": "nao_informado" },
+      "preco": 330, "economiaPrime": 120, "reservar": true, "obs": "Tem carnes, mas o cardápio é forte em frutos do mar: escolher só os pratos de carne. Reservar." },
+
+    { "id": "wunderwald", "nome": "Wunderwald", "tipo": "restaurante", "cozinha": "Alemão", "bairro": "Estrada Blumenau–Pomerode (R. XV de Novembro, 8444)", "cidade": "Pomerode",
+      "place_id": "ChIJbeouEHrl3pQR1ECgzDqx3Ws", "lat": -26.8052578, "lng": -49.1656532, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 4978, "horario": "Conferir no Google",
+      "prime": { "tem": false },
+      "preco": 250, "economiaPrime": 0, "obs": "Sem Prime: não há restaurante de Pomerode no Prime." },
+
+    { "id": "rancho-lemke", "nome": "Rancho Lemke", "tipo": "restaurante", "cozinha": "Alemão", "bairro": "Testo Alto (em frente à Nugali)", "cidade": "Pomerode",
+      "place_id": "ChIJS37raQzv3pQRB69kUo9yqTY", "lat": -26.6769073, "lng": -49.183882, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.8, "avaliacoes": 918, "horario": "Só almoço · fecha segunda e terça", "funcionamentoDias": [0, 3, 4, 5, 6],
+      "prime": { "tem": false },
+      "preco": 220, "economiaPrime": 0, "obs": "Só almoço. Fecha segunda e terça." },
+
+    { "id": "pao-de-lo", "nome": "Boutique do Pão de Ló", "tipo": "cafe", "cozinha": "Confeitaria", "bairro": "Fazenda (R. Jorge Tzachel, 250)", "cidade": "Itajaí",
+      "place_id": "ChIJn7Q_63HM2JQRB-xcXDoeHUg", "lat": -26.9188352, "lng": -48.6518313, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.6, "avaliacoes": 884, "horario": "Ter a Dom 10h–19h30 · fecha segunda", "funcionamentoDias": [0, 2, 3, 4, 5, 6],
+      "site": "https://boutiquedopaodelo.com.br",
+      "prime": { "tem": false },
+      "preco": 60, "economiaPrime": 0, "obs": "Café da tarde." },
+
+    { "id": "almoco-beto", "nome": "Almoço no Beto Carrero", "tipo": "restaurante", "cozinha": "Variado (dentro do parque)", "bairro": "Beto Carrero World", "cidade": "Penha",
+      "lat": null, "lng": null, "semMapa": true,
+      "prime": { "tem": false },
+      "preco": 150, "economiaPrime": 0, "obs": "Estimativa, editável." },
+
+    { "id": "almoco-interpraias", "nome": "Almoço na Interpraias", "tipo": "restaurante", "cozinha": "Variado", "bairro": "Interpraias", "cidade": "Balneário Camboriú",
+      "lat": null, "lng": null, "semMapa": true,
+      "prime": { "tem": false },
+      "preco": 150, "economiaPrime": 0, "obs": "Não há parceiro do Prime na Interpraias. Os restaurantes de lá são focados em frutos do mar: pedir carne, frango ou lanche. Fora da soma (valor editável)." },
+
+    { "id": "almoco-floripa", "nome": "Comida em Florianópolis", "tipo": "restaurante", "cozinha": "Variado", "bairro": "", "cidade": "Florianópolis",
+      "lat": null, "lng": null, "semMapa": true,
+      "prime": { "tem": false },
+      "preco": 0, "economiaPrime": 0, "obs": "Prime não vale em Florianópolis. Digite o valor estimado. Escolher carnes, massas ou lanches (sem frutos do mar e sem oriental)." },
+
+    { "id": "roda-fg", "nome": "Roda Gigante FG", "tipo": "atracao", "bairro": "Pioneiros (Estrada da Rainha, 1009)", "cidade": "Balneário Camboriú",
+      "lat": -26.9714906, "lng": -48.6313758, "coordConferida": true, "coordFonte": "OpenStreetMap: FG Big Wheel",
+      "horario": "Conferir. Há informação de que fecha às quartas.",
+      "prime": { "tem": true, "regra": "2x1 no ingresso (R$ 89 por pessoa): o casal paga R$ 89. Ingresso só na bilheteria.", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Horário de funcionamento", "feriado": "nao_informado" },
+      "precoSemPrime": 178, "precoComPrime": 89,
+      "dicas": ["Ir no fim de tarde para pegar a luz do pôr do sol.", "Há informação de que fecha às quartas: confirmar antes."] },
+
+    { "id": "alles-park", "nome": "Alles Park (Super Promo)", "tipo": "atracao", "bairro": "Av. 21 de Janeiro, 2300", "cidade": "Pomerode",
+      "lat": -26.7441546, "lng": -49.1781782, "coordConferida": true, "coordFonte": "OpenStreetMap: Alles Park, Av. 21 de Janeiro, 2300",
+      "horario": "Conferir no site. Prime: quinta a segunda 9h30–18h.",
+      "prime": { "tem": true, "regra": "2x1 na bilheteria: casal paga R$ 140. Vale de quinta a segunda, 9h30–18h, só na bilheteria.", "dias": [0, 1, 4, 5, 6], "horario": "Qui a Seg 9h30–18h", "feriado": "nao_informado" },
+      "precoSemPrime": 210, "precoComPrime": 140,
+      "dicas": ["Sem Prime, o mais barato é comprar online com 24h de antecedência: R$ 105 cada (R$ 210 o casal).", "Levar casaco e luvas para a Vila da Neve.", "Preço editável."] },
+
+    { "id": "beto-carrero", "nome": "Beto Carrero World", "tipo": "atracao", "bairro": "Penha", "cidade": "Penha",
+      "lat": -26.8041971, "lng": -48.6204422, "coordConferida": true, "coordFonte": "OpenStreetMap: Beto Carrero World",
+      "horario": "Bilheteria 7h30 · atividades 10h · filas fecham 18h · encerramento 20h",
+      "prime": { "tem": false },
+      "precoSemPrime": 200, "precoComPrime": 200,
+      "dicas": ["R$ 100 por pessoa. Comprar antecipado.", "Conferir o calendário de manutenção na véspera.", "Filas dos brinquedos fecham às 18h."] },
+
+    { "id": "parque-raimundo", "nome": "Parque Ecológico Raimundo Gonçález Malta", "tipo": "parque", "bairro": "Municípios (Alameda Delfim de Pádua Peixoto Filho, s/n)", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJiV6SG3W22JQR4q1m7yeLDQ0", "lat": -27.011164, "lng": -48.638154, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.5, "avaliacoes": 767, "horario": "Sáb e Dom 9h–18h · Seg a Sex 13h–17h",
+      "prime": { "tem": false },
+      "precoSemPrime": 0, "precoComPrime": 0, "precoConferir": true,
+      "dicas": ["Trilhas curtas e planas, cerca de 1 hora.", "Não aceita cachorro.", "Levar repelente.", "Entrada: conferir (valor editável)."] },
+
+    { "id": "roddertown", "nome": "Roddertown", "tipo": "atracao", "bairro": "Vila Real (Rua Dom Afonso, 430)", "cidade": "Balneário Camboriú",
+      "lat": -27.0072281, "lng": -48.6234172, "coordConferida": false, "coordFonte": "OpenStreetMap: Rua Dom Afonso (rua conferida, número 430 não localizado)",
+      "horario": "Todos os dias 10h–22h",
+      "prime": { "tem": false },
+      "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Entrada grátis.", "Bom para ir à noite."] },
+
+    { "id": "garagem-bc", "nome": "Garagem BC", "tipo": "atracao", "bairro": "Carros antigos e fliperama", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJx_zHVAC32JQRXzw9zDmbGPY", "lat": -27.0228644, "lng": -48.6073733, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "nota": 4.9, "horario": "Qui a Dom 10h–19h · fecha seg a qua",
+      "prime": { "tem": true, "regra": "2x1 no ingresso", "dias": [0, 4, 5, 6], "horario": "Qui a Dom 10h–19h", "feriado": "nao_informado" },
+      "precoSemPrime": null, "precoComPrime": null, "opcional": true,
+      "dicas": ["Boa opção para dia de chuva.", "Preço: preencher."] },
+
+    { "id": "museu-automovel", "nome": "Museu do Automóvel de Pomerode", "tipo": "atracao", "bairro": "", "cidade": "Pomerode",
+      "lat": -26.7337816, "lng": -49.1737909, "coordConferida": true, "coordFonte": "OpenStreetMap: Museu do Automóvel, R. Hermann Weege, 544",
+      "horario": "Conferir",
+      "prime": { "tem": true, "regra": "2x1 no ingresso", "dias": [0, 1, 2, 3, 4, 5, 6], "horario": "Conferir", "feriado": "nao_informado" },
+      "precoSemPrime": null, "precoComPrime": null, "opcional": true,
+      "dicas": ["Opcional. Preço: preencher."] },
+
+    { "id": "passarela-barra", "nome": "Passarela da Barra", "tipo": "atracao", "bairro": "Barra Sul / Barra", "cidade": "Balneário Camboriú",
+      "lat": -27.0071275, "lng": -48.6043355, "coordConferida": true, "coordFonte": "OpenStreetMap: Passarela Estaiada da Barra Sul",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Pôr do sol por volta das 20h10 nesta época."] },
+
+    { "id": "barra-sul", "nome": "Barra Sul", "tipo": "atracao", "bairro": "Barra Sul", "cidade": "Balneário Camboriú",
+      "lat": -27.0062, "lng": -48.6098, "coordConferida": false, "coordFonte": "aproximada (região da Barra Sul)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": ["Passeio a pé na orla."] },
+
+    { "id": "molhe-barra-norte", "nome": "Molhe da Barra Norte", "tipo": "praia", "bairro": "Barra Norte", "cidade": "Balneário Camboriú",
+      "lat": -26.9716138, "lng": -48.6326736, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Início da trilha do Pontal Norte até a Praia do Buraco.", "Tênis e água."] },
+
+    { "id": "praia-do-buraco", "nome": "Praia do Buraco", "tipo": "praia", "bairro": "Pontal Norte", "cidade": "Balneário Camboriú",
+      "place_id": "ChIJy67wdO7J2JQR6kCGHW2N35M", "lat": -26.9672994, "lng": -48.6278462, "coordConferida": true, "coordFonte": "informada pelo usuário",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": ["Final da trilha do Pontal Norte."] },
+
+    { "id": "praia-central", "nome": "Praia Central", "tipo": "praia", "bairro": "Centro", "cidade": "Balneário Camboriú",
+      "lat": -26.9930, "lng": -48.6315, "coordConferida": false, "coordFonte": "aproximada (meio da orla)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": [] },
+
+    { "id": "praia-pinho", "nome": "Praia do Pinho", "tipo": "praia", "bairro": "Interpraias", "cidade": "Balneário Camboriú",
+      "lat": -27.0211674, "lng": -48.5760291, "coordConferida": true, "coordFonte": "OpenStreetMap: Praia do Pinho",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["É praia de naturismo na área principal; dá para ver do mirante na estrada."] },
+
+    { "id": "praia-estaleiro", "nome": "Praia do Estaleiro", "tipo": "praia", "bairro": "Interpraias", "cidade": "Balneário Camboriú",
+      "lat": -27.0262436, "lng": -48.580555, "coordConferida": true, "coordFonte": "OpenStreetMap: Praia do Estaleiro",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Chegar antes das 10h por causa do estacionamento."] },
+
+    { "id": "praia-estaleirinho", "nome": "Praia do Estaleirinho", "tipo": "praia", "bairro": "Interpraias", "cidade": "Balneário Camboriú",
+      "lat": -27.049268, "lng": -48.5877683, "coordConferida": true, "coordFonte": "OpenStreetMap: Praia do Estaleirinho",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": [] },
+
+    { "id": "centro-itajai", "nome": "Centro de Itajaí", "tipo": "atracao", "bairro": "Centro / Beira Rio", "cidade": "Itajaí",
+      "lat": -26.9078, "lng": -48.6620, "coordConferida": false, "coordFonte": "aproximada (centro da cidade)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": ["Passeio à noite na Beira Rio."] },
+
+    { "id": "porto-belo-outlet", "nome": "Porto Belo Outlet Premium", "tipo": "compras", "bairro": "BR-101 km 159", "cidade": "Porto Belo",
+      "lat": -27.2018787, "lng": -48.6130545, "coordConferida": true, "coordFonte": "OpenStreetMap: Porto Belo Outlet Premium",
+      "horario": "Conferir no site", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Lugano e Maestro Gelato ficam aqui dentro (Prime 2x1)."] },
+
+    { "id": "ifashion-tijucas", "nome": "I Fashion Outlet Tijucas", "tipo": "compras", "bairro": "BR-101 km 165", "cidade": "Tijucas",
+      "lat": -27.2553513, "lng": -48.6297424, "coordConferida": true, "coordFonte": "OpenStreetMap: Outlet Fashion, Tijucas",
+      "horario": "Conferir no site", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": [] },
+
+    { "id": "porto-belo", "nome": "Porto Belo (orla)", "tipo": "praia", "bairro": "Centro", "cidade": "Porto Belo",
+      "lat": -27.1578, "lng": -48.5528, "coordConferida": false, "coordFonte": "aproximada (centro da cidade)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": ["Fim de tarde."] },
+
+    { "id": "bombinhas", "nome": "Bombinhas", "tipo": "praia", "bairro": "Centro", "cidade": "Bombinhas",
+      "lat": -27.1440, "lng": -48.5145, "coordConferida": false, "coordFonte": "aproximada (centro da cidade)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": ["Fim de tarde."] },
+
+    { "id": "florianopolis", "nome": "Florianópolis (Ponte Hercílio Luz)", "tipo": "atracao", "bairro": "Centro", "cidade": "Florianópolis",
+      "lat": -27.5935, "lng": -48.5653, "coordConferida": false, "coordFonte": "aproximada",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0,
+      "dicas": ["Prime não vale em Florianópolis."] },
+
+    { "id": "pomerode-centro", "nome": "Centro de Pomerode", "tipo": "atracao", "bairro": "Centro", "cidade": "Pomerode",
+      "lat": -26.7405, "lng": -49.1770, "coordConferida": false, "coordFonte": "aproximada (centro da cidade)",
+      "horario": "Livre", "prime": { "tem": false }, "precoSemPrime": 0, "precoComPrime": 0, "dicas": [] }
+  ],
+
+  "comboAllesRoda": { "nome": "Combo Alles Park + Roda Gigante", "precoPessoa": 125, "precoCasal": 250, "separadoComPrime": 229, "obs": "Só comparação: com o Prime separado sai R$ 229 o casal (R$ 140 + R$ 89)." },
+
+  "descartados": [
+    { "nome": "Dom Amado", "motivo": "Nota 4,2." },
+    { "nome": "Las Leñas Itapema", "motivo": "Nota 4,2 e queixa de comida velha." },
+    { "nome": "Forneria Oliva (Outlet)", "motivo": "Nota 3,8." },
+    { "nome": "Sinhá Benta (Outlet)", "motivo": "Nota 3,9." },
+    { "nome": "Montana Grill", "motivo": "Reclamações de carne estragada." },
+    { "nome": "Raízes Andinas", "motivo": "Peruano, cardápio puxado para peixe e ceviche." },
+    { "nome": "Japón by Cleber e qualquer japonês ou oriental", "motivo": "Não comemos comida oriental." },
+    { "nome": "Bar Flutuante Porto do Sol (Bombinhas)", "motivo": "Frutos do mar." },
+    { "nome": "Costão Parador Frutos do Mar", "motivo": "Só serve frutos do mar." },
+    { "nome": "Matuto", "motivo": "Só serve frutos do mar." },
+    { "nome": "Rodízio do Orla", "motivo": "Só serve frutos do mar." }
+  ],
+
+  "blocos": {
+    "outlets": {
+      "titulo": "Outlets: Itapema, Porto Belo e Tijucas",
+      "programacao": [
+        { "hora": "09:00", "texto": "Saída de BC pela BR-101 (sentido sul)" },
+        { "hora": "09:30", "texto": "Café no Sophis Café (anexo à Havan, Itapema)", "lugar": "sophis" },
+        { "hora": "10:30", "texto": "Porto Belo Outlet Premium (BR-101 km 159)", "lugar": "porto-belo-outlet" },
+        { "hora": "12:30", "texto": "Lanche de almoço no Lugano (dentro do outlet)", "lugar": "lugano" },
+        { "hora": "13:15", "texto": "Gelato no Maestro Gelato e Café (dentro do outlet)", "lugar": "maestro" },
+        { "hora": "14:00", "texto": "I Fashion Outlet Tijucas (BR-101 km 165)", "lugar": "ifashion-tijucas" },
+        { "hora": "16:30", "texto": "Fim de tarde em Porto Belo", "lugar": "porto-belo" },
+        { "hora": "17:30", "texto": "Bombinhas", "lugar": "bombinhas" },
+        { "hora": "19:30", "texto": "Jantar na volta: Alberto's (rodízio de pizza, Itapema)", "lugar": "albertos" }
+      ],
+      "refeicoes": [
+        { "tipo": "Café da manhã", "principal": "sophis" },
+        { "tipo": "Lanche de almoço", "principal": "lugano", "reserva": "truck-da-nona", "obsReserva": "Truck da Nona: reserva para almoço salgado (fora da soma)" },
+        { "tipo": "Sobremesa", "principal": "maestro" },
+        { "tipo": "Jantar", "principal": "albertos" }
+      ],
+      "atracoes": [],
+      "deslocamentos": [
+        "BC → Itapema (Sophis): ~25 min pela BR-101",
+        "Itapema → Porto Belo Outlet (km 159) → I Fashion Tijucas (km 165)",
+        "Tijucas → Porto Belo / Bombinhas → Itapema (jantar) → BC",
+        "Pedágio de Porto Belo: R$ 5,90 em cada sentido"
+      ],
+      "gasolina": 49, "pedagio": 11.80,
+      "avisos": [
+        "Pedágio de Porto Belo: R$ 5,90 em cada sentido (R$ 11,80).",
+        "Evitar a BR-101 entre 17h e 19h: jantar no Alberto's e voltar depois.",
+        "Lugano tem nota 4,3: se não agradar, Truck da Nona (Itapema) é a reserva salgada."
+      ]
+    },
+    "florianopolis": {
+      "titulo": "Florianópolis",
+      "programacao": [
+        { "hora": "08:00", "texto": "Saída de BC pela BR-101 (sentido sul)" },
+        { "hora": "10:00", "texto": "Florianópolis: Ponte Hercílio Luz, Centro histórico, Lagoa da Conceição", "lugar": "florianopolis" },
+        { "hora": "12:30", "texto": "Almoço em Florianópolis (sem Prime; escolher carnes, massas ou lanches)", "lugar": "almoco-floripa" },
+        { "hora": "15:30", "texto": "Saída de volta (antes do pico da BR-101 das 17h às 19h)" },
+        { "hora": "20:00", "texto": "Jantar em BC: Nuur Lebanese Bakery", "lugar": "nuur" }
+      ],
+      "refeicoes": [
+        { "tipo": "Almoço", "principal": "almoco-floripa" },
+        { "tipo": "Jantar", "principal": "nuur", "reserva": "yor-burger" }
+      ],
+      "atracoes": [],
+      "deslocamentos": ["BC → Florianópolis: ~1h30 pela BR-101 (sem trânsito)", "Pedágio de Porto Belo: R$ 5,90 em cada sentido"],
+      "gasolina": 83, "pedagio": 11.80,
+      "avisos": [
+        "Prime NÃO vale em Florianópolis.",
+        "Nesse cenário, o dia dos outlets (Sophis, outlets, Lugano, Maestro, Alberto's) passa para sexta 08/01.",
+        "Evitar a BR-101 entre 17h e 19h: sair até 15h30 ou depois das 19h30."
+      ]
+    },
+    "livre": {
+      "titulo": "Dia livre (ou reserva para chuva)",
+      "programacao": [
+        { "hora": "09:00", "texto": "Praia ou descanso", "lugar": "praia-central" },
+        { "hora": "14:00", "texto": "Se chover: Garagem BC (carros antigos e fliperama, 2x1 no Prime, Qui a Dom 10h–19h)", "lugar": "garagem-bc" },
+        { "hora": "20:00", "texto": "Jantar: Nuur Lebanese Bakery", "lugar": "nuur" }
+      ],
+      "refeicoes": [
+        { "tipo": "Jantar", "principal": "nuur", "reserva": "cottura" }
+      ],
+      "atracoes": [ { "lugar": "garagem-bc", "soma": false } ],
+      "deslocamentos": ["Tudo em BC"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Garagem BC fecha de segunda a quarta (sexta abre).", "Cottura (reserva): jantar só quinta e sexta, 19h30–23h."]
+    }
+  },
+
+  "dias": [
+    { "id": "2026-12-29", "titulo": "Chegada + pôr do sol na Barra",
+      "programacao": [
+        { "hora": "14:00", "texto": "Chegada e check-in", "lugar": "hospedagem" },
+        { "hora": "16:00", "texto": "Praia", "lugar": "praia-central" },
+        { "hora": "19:45", "texto": "Pôr do sol na Passarela da Barra (sol se põe ~20h10)", "lugar": "passarela-barra" },
+        { "hora": "20:45", "texto": "Jantar: Bestburguer (Barra Sul, pertinho da Passarela)", "lugar": "bestburguer" }
+      ],
+      "refeicoes": [ { "tipo": "Jantar", "principal": "bestburguer", "reserva": "yor-burger" } ],
+      "atracoes": [],
+      "deslocamentos": ["Chegada a BC", "Passarela da Barra e Bestburguer ficam lado a lado na Barra Sul"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Bestburguer fecha às segundas (hoje é terça, ok)."] },
+
+    { "id": "2026-12-30", "titulo": "Praia + Roddertown",
+      "programacao": [
+        { "hora": "09:00", "texto": "Praia", "lugar": "praia-central" },
+        { "hora": "13:00", "texto": "Almoço em casa e descanso" },
+        { "hora": "17:30", "texto": "Roddertown (entrada grátis, 10h–22h)", "lugar": "roddertown" },
+        { "hora": "20:00", "texto": "Jantar: Duladu Balneário Shopping (perto do Roddertown)", "lugar": "duladu" }
+      ],
+      "refeicoes": [ { "tipo": "Jantar", "principal": "duladu", "reserva": "sabor-na-brasa" } ],
+      "atracoes": [ { "lugar": "roddertown" } ],
+      "deslocamentos": ["Roddertown (Vila Real) → Balneário Shopping: poucos minutos de carro"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Roddertown não tem Prime (é grátis)."] },
+
+    { "id": "2026-12-31", "titulo": "Réveillon",
+      "programacao": [
+        { "hora": "09:00", "texto": "Praia de manhã", "lugar": "praia-central" },
+        { "hora": "15:00", "texto": "Mercado e descanso (ir cedo: o trânsito piora à tarde)" },
+        { "hora": "20:00", "texto": "Jantar em casa" },
+        { "hora": "23:30", "texto": "Fogos na Praia Central (ir a pé)", "lugar": "praia-central" }
+      ],
+      "refeicoes": [],
+      "atracoes": [],
+      "deslocamentos": ["Deixar o carro parado: ruas da orla fechadas à noite"],
+      "gasolina": 0, "pedagio": 0,
+      "avisos": ["Trânsito pesado e ruas fechadas na orla à noite.", "Sem restaurante hoje: jantar em casa."] },
+
+    { "id": "2027-01-01", "titulo": "Ano-Novo: descanso + Molhe e trilha", "feriado": true,
+      "programacao": [
+        { "hora": "10:00", "texto": "Descanso" },
+        { "hora": "16:00", "texto": "Molhe da Barra Norte", "lugar": "molhe-barra-norte" },
+        { "hora": "16:30", "texto": "Trilha do Pontal Norte até a Praia do Buraco", "lugar": "praia-do-buraco" },
+        { "hora": "20:30", "texto": "Jantar: Guacamole (aceita Prime no feriado)", "lugar": "guacamole" }
+      ],
+      "refeicoes": [ { "tipo": "Jantar", "principal": "guacamole", "reserva": "didge" } ],
+      "atracoes": [],
+      "deslocamentos": ["BC Centro → Barra Norte (Molhe): ~10 min", "Guacamole fica na Barra Sul"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Feriado: Guacamole e Didge aceitam Prime no feriado.", "Reservar o Guacamole com antecedência."] },
+
+    { "id": "2027-01-02", "titulo": "Interpraias",
+      "programacao": [
+        { "hora": "08:45", "texto": "Saída para a Interpraias (chegar antes das 10h por causa do estacionamento)" },
+        { "hora": "09:30", "texto": "Praia do Estaleiro", "lugar": "praia-estaleiro" },
+        { "hora": "12:30", "texto": "Almoço por lá (sem Prime; pedir carne, frango ou lanche)", "lugar": "almoco-interpraias" },
+        { "hora": "14:30", "texto": "Praia do Estaleirinho", "lugar": "praia-estaleirinho" },
+        { "hora": "16:30", "texto": "Praia do Pinho (mirante)", "lugar": "praia-pinho" },
+        { "hora": "20:30", "texto": "Jantar: Cantina Crush", "lugar": "cantina-crush" }
+      ],
+      "refeicoes": [
+        { "tipo": "Almoço", "principal": "almoco-interpraias", "soma": false },
+        { "tipo": "Jantar", "principal": "cantina-crush", "reserva": "nuur" }
+      ],
+      "atracoes": [],
+      "deslocamentos": ["BC → Interpraias pela Av. Interpraias: ~20 a 30 min, estrada sinuosa"],
+      "gasolina": 20, "pedagio": 0,
+      "avisos": ["Chegar antes das 10h: estacionamento lota.", "Almoço da Interpraias: sem Prime, fora da soma (R$ 150, editável).", "Reservar a Cantina Crush.", "Sábado: evitar a BR-101 à tarde."] },
+
+    { "id": "2027-01-03", "titulo": "Parque Raimundo Malta + Roda Gigante + Barra Sul",
+      "programacao": [
+        { "hora": "09:00", "texto": "Parque Ecológico Raimundo Gonçález Malta (trilhas planas, ~1h; levar repelente)", "lugar": "parque-raimundo" },
+        { "hora": "11:00", "texto": "Praia ou descanso", "lugar": "praia-central" },
+        { "hora": "17:00", "texto": "Roda Gigante FG (2x1 no Prime, só na bilheteria)", "lugar": "roda-fg" },
+        { "hora": "19:00", "texto": "Passeio na Barra Sul", "lugar": "barra-sul" },
+        { "hora": "20:30", "texto": "Jantar: Sabor na Brasa (prato para 2 com 50%)", "lugar": "sabor-na-brasa" }
+      ],
+      "refeicoes": [ { "tipo": "Jantar", "principal": "sabor-na-brasa", "reserva": "yor-burger" } ],
+      "atracoes": [ { "lugar": "parque-raimundo" }, { "lugar": "roda-fg" } ],
+      "deslocamentos": ["Parque (bairro Municípios) → Centro: ~10 min", "Roda FG (Pioneiros) → Barra Sul: ~15 min"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Parque Raimundo Malta: domingo abre 9h–18h. Não aceita cachorro.", "Roda FG: há informação de que fecha às quartas (hoje é domingo)."] },
+
+    { "id": "2027-01-04", "titulo": "Beto Carrero World", "beto": true,
+      "programacao": [
+        { "hora": "07:45", "texto": "Saída de BC para Penha (BR-101 norte)" },
+        { "hora": "08:45", "texto": "Chegada ao Beto Carrero (roteiro interno na tela Beto Carrero)", "lugar": "beto-carrero" },
+        { "hora": "12:15", "texto": "Almoço dentro do parque (sem Prime)", "lugar": "almoco-beto" },
+        { "hora": "20:30", "texto": "Volta para BC" },
+        { "hora": "21:30", "texto": "Jantar leve opcional: O Terrier (aberto até 0h)", "lugar": "o-terrier" }
+      ],
+      "refeicoes": [
+        { "tipo": "Almoço", "principal": "almoco-beto" },
+        { "tipo": "Jantar leve (opcional)", "principal": "o-terrier", "reserva": "yor-burger" }
+      ],
+      "atracoes": [ { "lugar": "beto-carrero" } ],
+      "deslocamentos": ["BC → Beto Carrero (Penha): ~45 min a 1h pela BR-101", "Volta por volta das 20h30"],
+      "gasolina": 37, "pedagio": 0, "estacionamento": 0,
+      "avisos": ["Filas dos brinquedos fecham às 18h.", "Conferir o calendário de manutenção do parque na véspera.", "Levar roupa extra ou capa de chuva para o Crazy River.", "Ingressos: R$ 200 o casal, sem Prime. Estacionamento: preencher."] },
+
+    { "id": "2027-01-05", "titulo": "Itajaí: Pão de Ló + Centro",
+      "programacao": [
+        { "hora": "09:00", "texto": "Praia de manhã", "lugar": "praia-central" },
+        { "hora": "15:30", "texto": "Café da tarde na Boutique do Pão de Ló", "lugar": "pao-de-lo" },
+        { "hora": "18:00", "texto": "Centro de Itajaí e Beira Rio", "lugar": "centro-itajai" },
+        { "hora": "20:00", "texto": "Jantar: Vino!", "lugar": "vino" }
+      ],
+      "refeicoes": [
+        { "tipo": "Café da tarde", "principal": "pao-de-lo" },
+        { "tipo": "Jantar", "principal": "vino", "reserva": "hanks" }
+      ],
+      "atracoes": [],
+      "deslocamentos": ["BC → Itajaí: ~25 min", "Ir antes das 17h para fugir do pico da BR-101"],
+      "gasolina": 15, "pedagio": 0,
+      "avisos": ["Boutique do Pão de Ló fecha às segundas (hoje é terça, ok).", "Sabor na Brasa: Prime não vale às terças."] },
+
+    { "id": "2027-01-06", "titulo": "Outlets ou Florianópolis",
+      "blocoPorCenario": { "cenario": "dia06", "opcoes": { "outlets": "outlets", "florianopolis": "florianopolis" } } },
+
+    { "id": "2027-01-07", "titulo": "Pomerode: Alles Park + almoço alemão",
+      "cenarioTransporte": "pomerode",
+      "programacao": [
+        { "hora": "07:30", "texto": "Saída de BC para Pomerode (~1h30)" },
+        { "hora": "09:30", "texto": "Alles Park (Prime 2x1 na bilheteria; casaco e luvas para a Vila da Neve)", "lugar": "alles-park" },
+        { "hora": "12:45", "texto": "Almoço alemão: Wunderwald (estrada Blumenau–Pomerode)", "lugar": "wunderwald" },
+        { "hora": "14:45", "texto": "Opcional: Museu do Automóvel de Pomerode (2x1 no Prime)", "lugar": "museu-automovel" },
+        { "hora": "16:00", "texto": "Centro de Pomerode", "lugar": "pomerode-centro" },
+        { "hora": "17:00", "texto": "Volta para BC" }
+      ],
+      "refeicoes": [ { "tipo": "Almoço", "principal": "wunderwald", "reserva": "rancho-lemke" } ],
+      "atracoes": [ { "lugar": "alles-park" }, { "lugar": "museu-automovel", "soma": false } ],
+      "deslocamentos": ["BC → Pomerode: ~1h30 (BR-101 e BR-470, passando por Blumenau)", "Volta: evitar BR-101 entre 17h e 19h"],
+      "gasolinaCenario": { "carro": 98, "carona": 0 }, "pedagio": 0,
+      "avisos": ["Almoço sem Prime: não há restaurante de Pomerode no Prime.", "Blumenau não é coberta pelo Prime.", "Rancho Lemke (reserva): só almoço, fecha segunda e terça.", "Alles Park: Prime vale de quinta a segunda, 9h30–18h, só na bilheteria. Sem Prime, comprar online 24h antes (R$ 105 cada)."] },
+
+    { "id": "2027-01-08", "titulo": "Dia livre ou outlets",
+      "blocoPorCenario": { "cenario": "dia06", "opcoes": { "outlets": "livre", "florianopolis": "outlets" } } },
+
+    { "id": "2027-01-09", "titulo": "Praia + último jantar especial",
+      "programacao": [
+        { "hora": "09:00", "texto": "Praia", "lugar": "praia-central" },
+        { "hora": "17:00", "texto": "Começar a arrumar as malas" },
+        { "hora": "20:30", "texto": "Último jantar: Pastaio", "lugar": "pastaio" }
+      ],
+      "refeicoes": [ { "tipo": "Jantar", "principal": "pastaio", "reserva": "drummond", "obsReserva": "Drummond: escolher pratos de carne; reservar." } ],
+      "atracoes": [],
+      "deslocamentos": ["Pastaio fica em Pioneiros"],
+      "gasolina": 5, "pedagio": 0,
+      "avisos": ["Reservar o Pastaio (e o Drummond, se for a escolha).", "Pastaio: Prime não vale no menu executivo.", "Sábado: evitar a BR-101 à tarde."] },
+
+    { "id": "2027-01-10", "titulo": "Volta para casa",
+      "programacao": [
+        { "hora": "09:00", "texto": "Checkout e malas no carro", "lugar": "hospedagem" },
+        { "hora": "10:00", "texto": "Abastecer e pegar a estrada" }
+      ],
+      "refeicoes": [],
+      "atracoes": [],
+      "deslocamentos": ["Domingo de volta costuma ter trânsito: sair cedo"],
+      "gasolina": 0, "pedagio": 0,
+      "avisos": ["A gasolina da viagem de volta não está na soma (valor editável)."] }
+  ],
+
+  "betoCarrero": {
+    "data": "2027-01-04",
+    "horariosParque": { "bilheteria": "07:30", "inicio": "10:00", "filasFecham": "18:00", "encerramento": "20:00" },
+    "links": {
+      "mapa": "https://www.interno.betocarrero.com.br/mapa-do-parque",
+      "atracoes": "https://www.interno.betocarrero.com.br/atracoes"
+    },
+    "avisoShows": "Os horários dos shows podem mudar sem aviso: confira no app ou no mural do parque e ajuste aqui.",
+    "timeline": [
+      { "id": "chegada", "hora": "08:45", "titulo": "Chegada, estacionamento, retirada dos benefícios e fotos na entrada", "tipo": "logistica" },
+      { "id": "tigor", "hora": "10:00", "titulo": "Tigor Mountain", "area": "Vila Germânica", "descricao": "Montanha-russa família", "alturaMin": "0,95 m", "intensidade": "Leve a média", "tipo": "brinquedo" },
+      { "id": "crazy-river", "hora": "10:40", "titulo": "Madagascar Crazy River Adventure", "descricao": "Bote, molha bastante", "alturaMin": "1,05 m", "intensidade": "Média", "tipo": "brinquedo", "obs": "Levar roupa extra ou capa." },
+      { "id": "hot-wheels-autopista", "hora": "11:30", "titulo": "Hot Wheels Turbo Drive + Autopista (bate-bate)", "alturaMin": "0,95 m / 1,10 m", "intensidade": "Leve", "tipo": "brinquedo" },
+      { "id": "almoco", "hora": "12:15", "titulo": "Almoço no parque (sem Prime)", "tipo": "refeicao" },
+      { "id": "hw-show", "hora": "13:30", "titulo": "Hot Wheels Epic Show", "intensidade": "Show", "tipo": "show" },
+      { "id": "dinomagic", "hora": "14:15", "titulo": "Ferrovia DinoMagic", "area": "Estação João Alves de Queiroz", "descricao": "Passeio de trem", "intensidade": "Leve", "tipo": "brinquedo" },
+      { "id": "xicaras", "hora": "15:15", "titulo": "Xícaras Malucas, Carrossel Veneziano e Portal da Escuridão", "intensidade": "Leve", "tipo": "brinquedo" },
+      { "id": "soaker", "hora": "16:15", "titulo": "Super Soaker Splash ou NERF Arcade", "alturaMin": "0,90 m (Super Soaker)", "intensidade": "Leve", "tipo": "brinquedo" },
+      { "id": "roda", "hora": "17:15", "titulo": "Roda-Gigante", "intensidade": "Leve", "tipo": "brinquedo", "obs": "Entrar na fila antes das 18h." },
+      { "id": "fotos", "hora": "18:00", "titulo": "Sorvete e fotos: Castelo das Nações, Chapéu e Bota Gigante, esculturas Romero Britto, Ponte Pênsil", "area": "Cowboyland · Praça de Eventos", "intensidade": "Passeio", "tipo": "passeio" },
+      { "id": "lugar-praca", "hora": "19:30", "titulo": "Pegar lugar na Praça de Eventos", "area": "Praça de Eventos", "tipo": "logistica" },
+      { "id": "trolls", "hora": "20:00", "titulo": "No Ritmo de Trolls (para a Maria)", "area": "Praça de Eventos", "intensidade": "Show", "tipo": "show" },
+      { "id": "volta", "hora": "20:30", "titulo": "Volta para BC", "tipo": "logistica" }
+    ],
+    "shows": ["hw-show", "trolls"],
+    "opcionais": [
+      { "nome": "Barco Pirata", "alturaMin": "1,20 m", "intensidade": "Frio na barriga médio" },
+      { "nome": "Spin Blast", "alturaMin": "1,20 m", "intensidade": "Frio na barriga médio" }
+    ],
+    "personagens": [
+      { "nome": "Trolls", "horarios": ["10:15", "11:15", "15:15"] },
+      { "nome": "Shrek", "horarios": ["10:30", "14:15", "15:00"] },
+      { "nome": "Madagascar", "horarios": ["13:30", "14:00"] },
+      { "nome": "Bob Esponja", "horarios": ["11:30", "13:30", "15:30"] }
+    ],
+    "naoVamos": [
+      "Big Drop (antiga Big Tower)", "Fire Whip", "Tchibum", "Rebuliço",
+      "Show Excalibur", "Madagascar Circus Show", "Show O Sonho do Cowboy"
+    ]
+  },
+
+  "avisosGerais": [
+    "Evitar a BR-101 entre 17h e 19h e nos sábados à tarde.",
+    "Reservar com antecedência: Guacamole, Cantina Crush, Pastaio (e Drummond, se for a escolha).",
+    "Fechados: Bestburguer na segunda; Sabor na Brasa (Prime) na terça; Boutique do Pão de Ló na segunda; Rancho Lemke na segunda e na terça; Garagem BC de segunda a quarta; Parque Raimundo Malta só à tarde em dia útil.",
+    "Beto Carrero: filas dos brinquedos fecham às 18h; conferir o calendário de manutenção na véspera.",
+    "Os preços de restaurante são estimativas: todos podem ser editados (nas telas Comer e Custos, ou no data.json).",
+    "Nenhuma sugestão do app é de frutos do mar ou comida oriental. Em lugares com cardápio misto (Interpraias, Drummond, rodízio de pizza), pedir carne, frango, massa ou lanche."
+  ],
+
+  "checklistPadrao": [
+    "Ingressos do Beto Carrero comprados",
+    "Conferir o calendário de manutenção do Beto Carrero na véspera (03/01)",
+    "Reserva: Guacamole (01/01)",
+    "Reserva: Cantina Crush (02/01)",
+    "Reserva: Pastaio (09/01)",
+    "Reserva: Drummond (só se for a escolha)",
+    "Assinar o Prime Gourmet (12x de R$ 20,75) e baixar o app",
+    "Lista \"Viagem 2026🌊✨\" montada no Google Maps",
+    "Alles Park: se for sem Prime, comprar online 24h antes",
+    "Repelente",
+    "Protetor solar e chapéu",
+    "Roupa extra ou capa de chuva para o Crazy River",
+    "Roupa de frio, casaco e luvas para a Vila da Neve",
+    "Tênis para a trilha do Pontal Norte",
+    "Dinheiro trocado para o pedágio de Porto Belo",
+    "Carregador portátil (powerbank)",
+    "Revisão do carro e calibragem dos pneus"
+  ]
+}

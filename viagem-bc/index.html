@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BC 2026/27 · Viagem</title>
+  <meta name="description" content="Roteiro da viagem a Balneário Camboriú, 29/12/2026 a 10/01/2027">
+  <meta name="theme-color" content="#0b6e99" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1720" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="BC 2026">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/hoje" class="brand" aria-label="Início">🌊 BC 26/27</a>
+    <button class="hosp-pill" data-act="hosp" aria-label="Editar hospedagem">🏠 <span id="hosp-nome">Hospedagem</span></button>
+    <button class="icon-btn" data-act="tema" aria-label="Alternar tema" id="tema-btn">🌓</button>
+  </header>
+
+  <main id="app" tabindex="-1"><p class="loading">Carregando…</p></main>
+
+  <section id="map-wrap" hidden>
+    <div class="map-filters" id="map-filters"></div>
+    <div id="map"></div>
+  </section>
+
+  <nav class="tabbar" aria-label="Navegação">
+    <a href="#/hoje" data-tab="hoje"><span>📅</span>Hoje</a>
+    <a href="#/roteiro" data-tab="roteiro"><span>🗓️</span>Roteiro</a>
+    <a href="#/mapa" data-tab="mapa"><span>🗺️</span>Mapa</a>
+    <a href="#/comer" data-tab="comer"><span>🍽️</span>Comer</a>
+    <a href="#/mais" data-tab="mais"><span>☰</span>Mais</a>
+  </nav>
+
+  <dialog id="hosp-dlg">
+    <form method="dialog" class="dlg">
+      <h2>🏠 Hospedagem</h2>
+      <p class="muted">Vira o ponto de partida das rotas e aparece no mapa.</p>
+      <label>Nome<input name="nome" autocomplete="off" placeholder="Ex.: Apê da Av. Brasil"></label>
+      <label>Endereço<input name="endereco" autocomplete="street-address" placeholder="Rua, número, bairro, Balneário Camboriú"></label>
+      <div class="row2">
+        <label>Latitude<input name="lat" inputmode="decimal" placeholder="-26.99"></label>
+        <label>Longitude<input name="lng" inputmode="decimal" placeholder="-48.63"></label>
+      </div>
+      <button type="button" class="btn" data-act="geo">📍 Usar minha localização atual</button>
+      <fieldset class="seg-field">
+        <legend>As rotas partem de</legend>
+        <label class="radio"><input type="radio" name="origem" value="hospedagem"> Hospedagem</label>
+        <label class="radio"><input type="radio" name="origem" value="atual"> Onde eu estiver (GPS)</label>
+      </fieldset>
+      <div class="row2">
+        <button value="cancel" class="btn ghost">Cancelar</button>
+        <button value="ok" class="btn primary" data-act="hosp-salvar">Salvar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
